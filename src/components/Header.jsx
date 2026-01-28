@@ -1,6 +1,6 @@
-import {useState} from "react"
+export default function Header({cart}) {
 
-export default function Header() {
+    console.log(cart)
 
    
 
