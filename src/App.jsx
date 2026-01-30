@@ -1,6 +1,6 @@
-import Header from "./components/header"
-import Guitar from "./components/guitar"
-import Footer from "./components/footer"
+import Header from "./components/Header"
+import Guitar from "./components/Guitar"
+import Footer from "./components/Footer"
 import db from "./data/guitarras"
 import { useEffect, useState } from "react"
 
