@@ -1,4 +1,4 @@
-export const db = [
+const db = [
     {
         id: 1,
         nombre: 'Lukather',
@@ -84,3 +84,5 @@ export const db = [
         precio: 379,
     },
 ]
+
+export default db
